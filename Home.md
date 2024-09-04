@@ -1,3 +1,10 @@
-# Table of Contents
+# HMLR linked-data applications landing site
 
-- [Running the app](https://github.com/epimorphics/lr-landing/wiki/Running-the-app)
+This repo provides the landing page experience for visitors to
+[landregistry.data.gov.uk](http://landregistry.data.gov.uk). The landing page
+provides links to the various open data services, and hosts the qonsole
+app, which allows users to run SPARQL queries against the linked-data dataset.
+
+Please see the other repositories in the [HM Land Registry Open
+Data](https://github.com/epimorphics/hmlr-linked-data/) project for more
+details.
