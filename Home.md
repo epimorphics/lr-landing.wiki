@@ -1,3 +1,5 @@
+# Table of Contents
+
 - [HMLR linked-data applications landing site](#hmlr-linked-data-applications-landing-site)
   * [Running the app locally](#running-the-app-locally)
     + [In development mode](#in-development-mode)
