@@ -1,17 +1,3 @@
 # Table of Contents
 
-- [HMLR linked-data applications landing site](#hmlr-linked-data-applications-landing-site)
-  * [Running the app locally](#running-the-app-locally)
-    + [In development mode](#in-development-mode)
-      - [Trouble shooting bundle install](#trouble-shooting-bundle-install)
-    + [In production mode](#in-production-mode)
-  * [Additional Information](#additional-information)
-    + [Updating the code](#updating-the-code)
-    + [Coding standards](#coding-standards)
-      - [Running code linting](#running-code-linting)
-      - [Running integration tests](#running-integration-tests)
-    + [Deployment](#deployment)
-      - [`entrypoint.sh`](#-entrypointsh-)
-    + [Runtime Configuration environment variables](#runtime-configuration-environment-variables)
-    + [Dependent gems](#dependent-gems)
-    + [Issues](#issues)
+- [Running the app](https://github.com/epimorphics/lr-landing/wiki/Running-the-app)
