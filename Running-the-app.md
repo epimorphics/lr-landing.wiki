@@ -1,4 +1,4 @@
-### In development mode
+## In development mode
 
 Begin by cloning [the Github repo](https://github.com/epimorphics/lr-landing)
 and installing the dependencies:
@@ -9,7 +9,7 @@ cd lr-landing &&
 bundle install
 ```
 
-#### Trouble shooting bundle install
+### Trouble shooting bundle install
 
 If bundle install does not work add a .bundle directory and create a config
 file. So you now have .bundle/config.
@@ -32,7 +32,7 @@ API_SERVICE_URL=http://localhost:8888 rails server
 
 Visit <http://localhost:3000> to view the local instance.
 
-### In production mode
+## In production mode
 
 Unlike other HMLR applications, the Landing application does not run run from a
 sub-directory.
