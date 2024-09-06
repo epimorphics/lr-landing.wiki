@@ -9,8 +9,10 @@ Please see the other repositories in the [HM Land Registry Open
 Data](https://github.com/epimorphics/hmlr-linked-data/) project for more
 details.
 
-## Table of Contents
+## Operator Notes
+TODO
 
+## Table of Contents for Developer Notes
 - [Additional Information](https://github.com/epimorphics/lr-landing/wiki/Additional-Information)
   * [Dependent gems](https://github.com/epimorphics/lr-landing/wiki/Additional-Information#dependent-gems)
   * [Issues](https://github.com/epimorphics/lr-landing/wiki/Additional-Information#issues)
