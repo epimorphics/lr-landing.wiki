@@ -28,7 +28,7 @@ of the application while developing the codebase locally:
     + [Running code linting](https://github.com/epimorphics/lr-landing/wiki/Coding-standards#running-code-linting)
     + [Running integration tests](https://github.com/epimorphics/lr-landing/wiki/Coding-standards#running-integration-tests)
 - [Deployment](https://github.com/epimorphics/lr-landing/wiki/Deployment)
-  * [entrypoint.sh](https://github.com/epimorphics/lr-landing/wiki/Deployment-&-Runtime-Config#entrypointsh)
+  * [entrypoint.sh](https://github.com/epimorphics/lr-landing/wiki/Deployment#entrypointsh)
 - [Running the app](https://github.com/epimorphics/lr-landing/wiki/Running-the-app)
   * [In development mode](https://github.com/epimorphics/lr-landing/wiki/Running-the-app#in-development-mode)
     + [Trouble shooting bundle install](https://github.com/epimorphics/lr-landing/wiki/Running-the-app#trouble-shooting-bundle-install)
