@@ -22,12 +22,3 @@ contained changes as well as the ability to diff agains the previous version.
 - There is a workaround to removing the PID lock of the Rails process in the
   event of the application crashing and not releasing the process.
 - The rails `SECRET_KEY_BASE` is created here.
-
-## Runtime Configuration environment variables
-
-We can use a number of environment variables to determine the runtime behaviour
-of the application while developing the codebase locally:
-
-| name                       | description                                                          |
-| -------------------------- | -------------------------------------------------------------------- |
-| `SENTRY_API_KEY`           | The Sentry DSN client key for the `lr-dgu-landing` Sentry app        |
