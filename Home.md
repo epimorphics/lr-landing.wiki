@@ -10,7 +10,7 @@ Data](https://github.com/epimorphics/hmlr-linked-data/) project for more
 details.
 
 ## Operator Notes
-### Environment Variables
+### Runtime Configuration environment variables
 
 We can use a number of environment variables to determine the runtime behaviour
 of the application while developing the codebase locally:
