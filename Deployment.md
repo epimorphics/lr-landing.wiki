@@ -1,5 +1,3 @@
-## Deployment
-
 The detailed deployment mapping is described in `deployment.yml`. At the time of
 writing, using the new infrastructure, the deployment process is as follows:
 
@@ -17,7 +15,7 @@ release on the repository using the same latest version number. Utilise the
 `Generate release notes from commit log` option to create specific notes on the
 contained changes as well as the ability to diff agains the previous version.
 
-### `entrypoint.sh`
+## `entrypoint.sh`
 
 - There is a workaround to removing the PID lock of the Rails process in the
   event of the application crashing and not releasing the process.
