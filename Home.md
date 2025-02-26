@@ -15,9 +15,11 @@ details.
 We can use a number of environment variables to determine the runtime behaviour
 of the application while developing the codebase locally:
 
-| name                       | description                                                          |
-| -------------------------- | -------------------------------------------------------------------- |
-| `SENTRY_API_KEY`           | The Sentry DSN client key for the `lr-dgu-landing` Sentry app        |
+| name              | description                                                          |
+| ----------------- | -------------------------------------------------------------------- |
+| `SENTRY_API_KEY`  | The Sentry DSN client key for the `lr-dgu-landing` Sentry app        |
+| `LOG_LEVEL`       | This defines the verbosity of the Rails logger per environment <sup id="a1">[1](#f1)</sup>   |
+
 
 ### Prometheus monitoring
 
@@ -95,3 +97,7 @@ Something roughly equivalent should be possible on Windows and Mac as well.
   * [In development mode](https://github.com/epimorphics/lr-landing/wiki/Running-the-app#in-development-mode)
     + [Trouble shooting bundle install](https://github.com/epimorphics/lr-landing/wiki/Running-the-app#trouble-shooting-bundle-install)
   * [In production mode](https://github.com/epimorphics/lr-landing/wiki/Running-the-app#in-production-mode)
+
+---
+
+<sub><b id="f1">1</b>: [In production mode, this defaults to `:info`; in development mode, it defaults to `:debug` if the env var is not set.](https://guides.rubyonrails.org/v3.0/configuring.html#:~:text=for%20this%20application.-,config.,%2C%20it%20defaults%20to%20%3Adebug.)[↩](#a1)</sub>
