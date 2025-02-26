@@ -6,7 +6,7 @@ and installing the dependencies:
 ```sh
 git clone git@github.com:epimorphics/lr-landing.git &&
 cd lr-landing &&
-bundle install
+make assets
 ```
 
 ### Troubleshooting bundle install
@@ -15,19 +15,19 @@ If bundle install does not work add a .bundle directory and create a config
 file. So you now have .bundle/config.
 Add the following line to the config file.
 BUNDLE_RUBYGEMS__PKG__GITHUB__COM: "your-username:your-personal-access-token"
-Then run bundle install again and eveything should work.
+Then run bundle install again and everything should work.
 
 Start the app locally for development:
 
 ```sh
-rails server
+make server
 ```
 
 If you want to be able to test `Qonsole` locally, you will need to run the app
 with the `API_SERVICE_URL` environment variable set to the URL of the Data API:
 
 ```sh
-API_SERVICE_URL=http://localhost:8888 rails server
+API_SERVICE_URL=http://localhost:8888 make server
 ```
 
 Visit <http://localhost:3000> to view the local instance.
@@ -58,15 +58,15 @@ You can start a production mode rails server locally using the following
 command:
 
 ```sh
-rails server -e production
+make server -e production
 ```
 
-N.B Ommitting the `-e` flag will default to `development` mode.
+N.B Omitting the `-e` flag will default to `development` mode.
 
 To test the running application visit <http://localhost:3000> in your browser.
 
 For more information on how to running a proxy to mimic production and run
-multple services together see
+multiple services together see
 [simple-web-proxy](https://github.com/epimorphics/simple-web-proxy/)
 
 With the proxy and Docker container running you can access the application as
