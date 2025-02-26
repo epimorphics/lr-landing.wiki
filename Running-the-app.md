@@ -9,7 +9,7 @@ cd lr-landing &&
 bundle install
 ```
 
-### Trouble shooting bundle install
+### Troubleshooting bundle install
 
 If bundle install does not work add a .bundle directory and create a config
 file. So you now have .bundle/config.
